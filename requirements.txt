@@ -1,0 +1,6 @@
+numpy==2.3.5
+opencv-python-headless==4.11.0.86
+scikit-learn==1.8.0
+joblib==1.5.3
+streamlit>=1.44,<2
+Pillow>=10
