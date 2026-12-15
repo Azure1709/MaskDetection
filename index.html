@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phát hiện đeo khẩu trang</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      height: 100dvh;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      font: 0.9rem system-ui, sans-serif;
+    }
+    iframe { width: 100%; height: 100%; min-height: 0; border: 0; }
+    footer { text-align: center; padding: 0.65rem; background: #f4f7fa; }
+    a { color: #17568b; }
+  </style>
+</head>
+<body>
+  <iframe title="Nhận diện khẩu trang trong ảnh"
+          src="https://azure1709-maskdetection.streamlit.app/?embed=true"></iframe>
+  <footer>
+    <a href="https://azure1709-maskdetection.streamlit.app/" target="_blank" rel="noopener">
+      Mở trực tiếp trên Streamlit ↗
+    </a>
+  </footer>
+</body>
+</html>

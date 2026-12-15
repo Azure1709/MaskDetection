@@ -1,5 +1,7 @@
 # Phát hiện đeo khẩu trang
 
+[Chạy demo trực tuyến trên Streamlit](https://azure1709-maskdetection.streamlit.app/) — chọn ảnh để nhận diện khẩu trang, không cần cài Python.
+
 Giải nén toàn bộ ZIP và mở thư mục MaskDetection trong VS Code. Dữ liệu gốc và trọng số đã có sẵn.
 
 ## Chạy demo trên Windows
